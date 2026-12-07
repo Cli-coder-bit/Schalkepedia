@@ -274,7 +274,8 @@ h1 {
   margin-top: 22px;
 }
 
-.tag-list span {
+.tag-list span,
+.tag-list li {
   padding: 9px 14px;
   color: var(--neon);
   border: 1px solid var(--border);
