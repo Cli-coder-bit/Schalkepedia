@@ -26,8 +26,9 @@ navLinks.forEach(link => {
 // Evidenzia la sezione attiva durante lo scorrimento
 const sections = document.querySelectorAll('main section[id]');
 
+
 function updateActiveLink() {
-  let currentSection = '';
+  let currentSection = 'home';
 
   sections.forEach(section => {
     const sectionTop = section.offsetTop - 150;
@@ -36,6 +37,15 @@ function updateActiveLink() {
       currentSection = section.id;
     }
   });
+
+  navLinks.forEach(link => {
+    link.classList.toggle(
+      'active',
+      link.getAttribute('href') === `#${currentSection}`
+    );
+  });
+}
+
 
   navLinks.forEach(link => {
     link.classList.toggle(
